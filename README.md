@@ -96,12 +96,12 @@ processor. Other platforms were not tested and may differ in the last digits.
 ## Earlier version
 
 An earlier study of the same question used a flow-level simulator and a different telemetry model. Its code
-and data are at <https://github.com/zaidcpp404/load-staleness-inband-twin>
-([10.5281/zenodo.25561909](https://doi.org/10.5281/zenodo.25561909)). Some of its results differ from the ones
+and data (version 2.4.0) are archived at
+[10.5281/zenodo.25561909](https://doi.org/10.5281/zenodo.25561909). Some of its results differ from the ones
 here. This study replaces it and uses none of its results.
 
-`src/ndt.cc` grew out of the ns-3 program in that repository. With its default options (`--model=1`) it
-still repeats those ns-3 runs, which `tools/check_records.py BINARY PATH_TO_THAT_REPOSITORY` tests. Comments
+`src/ndt.cc` grew out of the ns-3 program in that archive. With its default options (`--model=1`) it
+still repeats those ns-3 runs, which `tools/check_records.py BINARY PATH_TO_THAT_ARCHIVE` tests. Comments
 in the program about the fluid engine, `FLUID_MAPPING.md`, run R1 or Online Resource sections refer to that
 earlier work.
 
