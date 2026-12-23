@@ -1,0 +1,122 @@
+
+================ Study 2: 4000 runs
+
+--- nsfnet_A 256-byte packets
+J     load         raises  7/20 (below capacity  4/17), lowers 2; mean below capacity +0.0102, largest +4.8633
+J     stale        raises  1/20 (below capacity  1/17), lowers 0; mean below capacity +0.0225, largest +0.0910
+J     total        raises  6/20 (below capacity  3/17), lowers 0; mean below capacity +0.0327, largest +4.8837
+J     closure      raises  1/20 (below capacity  0/17), lowers 3; mean below capacity -0.1189, largest +0.3496
+J     closure_load raises  1/20 (below capacity  0/17), lowers 4; mean below capacity -0.1415, largest +0.2850
+J_D   load         raises 15/20 (below capacity 12/17), lowers 0; mean below capacity +0.2447, largest +3.6852
+J_D   stale        raises  0/20 (below capacity  0/17), lowers 1; mean below capacity +0.0006, largest +0.0055
+J_D   total        raises 14/20 (below capacity 11/17), lowers 0; mean below capacity +0.2453, largest +3.6881
+J_D   closure      raises  0/20 (below capacity  0/17), lowers 0; mean below capacity -0.0038, largest +0.0110
+J_D   closure_load raises  0/20 (below capacity  0/17), lowers 0; mean below capacity -0.0044, largest +0.0110
+JMC   load         raises 16/20 (below capacity 13/17), lowers 0; mean below capacity +0.1184, largest +0.7501
+JMC   stale        raises  0/20 (below capacity  0/17), lowers 0; mean below capacity +0.0026, largest +0.0097
+JMC   total        raises 17/20 (below capacity 14/17), lowers 0; mean below capacity +0.1210, largest +0.7512
+JMC   closure      raises  0/20 (below capacity  0/17), lowers 0; mean below capacity -0.0022, largest +0.0224
+JMC   closure_load raises  0/20 (below capacity  0/17), lowers 0; mean below capacity -0.0048, largest +0.0214
+F     stale        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.0096, largest +0.0832
+F     total        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.0096, largest +0.0832
+F     closure      raises  0/20 (below capacity  0/17), lowers 5; mean below capacity -0.0045, largest -0.0003
+skill stale        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.0961, largest +0.8318
+skill total        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.0961, largest +0.8318
+skill closure      raises  0/20 (below capacity  0/17), lowers 5; mean below capacity -0.0448, largest -0.0033
+H1: load 0.010, staleness 0.023, difference [-0.043, 0.020], load significant in 4/17 -> FAILS
+    load harm below capacity, acc: 0.042
+    load harm below capacity, bb: -0.032
+H2: F falls in 20/20
+H3: kappa and F loss: Spearman 0.99, partial given scale and rate 0.81 (p = 4.64e-05); share of samples lost: 0.99, partial 0.70 (p = 0.00119)
+    kappa 0.006 to 20.73; samples lost 0.029 to 0.830; largest F loss where kappa < 0.1: 0.0057
+H4: closure J positive 1, negative 3 of 20
+
+--- nsfnet_B 256-byte packets
+J     load         raises 11/20 (below capacity  8/17), lowers 0; mean below capacity +0.1879, largest +5.2976
+J     stale        raises  3/20 (below capacity  2/17), lowers 0; mean below capacity +0.0416, largest +0.1393
+J     total        raises 14/20 (below capacity 11/17), lowers 0; mean below capacity +0.2296, largest +5.4004
+J     closure      raises  7/20 (below capacity  5/17), lowers 0; mean below capacity +0.1123, largest +0.5255
+J     closure_load raises  4/20 (below capacity  3/17), lowers 0; mean below capacity +0.0706, largest +0.4226
+J_D   load         raises 17/20 (below capacity 14/17), lowers 0; mean below capacity +0.2684, largest +3.7059
+J_D   stale        raises  0/20 (below capacity  0/17), lowers 0; mean below capacity +0.0005, largest +0.0099
+J_D   total        raises 16/20 (below capacity 13/17), lowers 0; mean below capacity +0.2689, largest +3.7142
+J_D   closure      raises  0/20 (below capacity  0/17), lowers 0; mean below capacity -0.0066, largest +0.0886
+J_D   closure_load raises  0/20 (below capacity  0/17), lowers 0; mean below capacity -0.0071, largest +0.0832
+JMC   load         raises 17/20 (below capacity 14/17), lowers 0; mean below capacity +0.1211, largest +0.6660
+JMC   stale        raises  1/20 (below capacity  1/17), lowers 0; mean below capacity +0.0016, largest +0.0058
+JMC   total        raises 16/20 (below capacity 13/17), lowers 0; mean below capacity +0.1228, largest +0.6668
+JMC   closure      raises  0/20 (below capacity  0/17), lowers 0; mean below capacity +0.0078, largest +0.0337
+JMC   closure_load raises  0/20 (below capacity  0/17), lowers 0; mean below capacity +0.0062, largest +0.0318
+F     stale        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.0080, largest +0.0766
+F     total        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.0080, largest +0.0766
+F     closure      raises  0/20 (below capacity  0/17), lowers 5; mean below capacity -0.0040, largest +0.0003
+skill stale        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.0801, largest +0.7657
+skill total        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.0801, largest +0.7657
+skill closure      raises  0/20 (below capacity  0/17), lowers 5; mean below capacity -0.0407, largest +0.0029
+H1: load 0.188, staleness 0.042, difference [0.130, 0.163], load significant in 8/17 -> FAILS
+    load harm below capacity, acc: 0.042
+    load harm below capacity, bb: 0.146
+H2: F falls in 20/20
+H3: kappa and F loss: Spearman 0.99, partial given scale and rate 0.84 (p = 1.44e-05); share of samples lost: 0.98, partial 0.80 (p = 7.45e-05)
+    kappa 0.005 to 20.71; samples lost 0.015 to 0.833; largest F loss where kappa < 0.1: 0.0050
+H4: closure J positive 7, negative 0 of 20
+
+--- abilene 256-byte packets
+J     load         raises  3/20 (below capacity  0/17), lowers 4; mean below capacity -0.2375, largest +3.4711
+J     stale        raises  0/20 (below capacity  0/17), lowers 0; mean below capacity +0.0304, largest +0.5101
+J     total        raises  3/20 (below capacity  0/17), lowers 3; mean below capacity -0.2072, largest +3.4726
+J     closure      raises  0/20 (below capacity  0/17), lowers 10; mean below capacity -0.3057, largest +0.0428
+J     closure_load raises  0/20 (below capacity  0/17), lowers 10; mean below capacity -0.3360, largest +0.0260
+J_D   load         raises 15/20 (below capacity 12/17), lowers 0; mean below capacity +0.2587, largest +3.6135
+J_D   stale        raises  0/20 (below capacity  0/17), lowers 0; mean below capacity +0.0002, largest +0.0028
+J_D   total        raises 15/20 (below capacity 12/17), lowers 0; mean below capacity +0.2589, largest +3.6135
+J_D   closure      raises  0/20 (below capacity  0/17), lowers 0; mean below capacity +0.0048, largest +0.0273
+J_D   closure_load raises  0/20 (below capacity  0/17), lowers 0; mean below capacity +0.0046, largest +0.0268
+JMC   load         raises 16/20 (below capacity 13/17), lowers 0; mean below capacity +0.1058, largest +0.7271
+JMC   stale        raises  0/20 (below capacity  0/17), lowers 0; mean below capacity +0.0001, largest +0.0044
+JMC   total        raises 15/20 (below capacity 12/17), lowers 0; mean below capacity +0.1060, largest +0.7271
+JMC   closure      raises  0/20 (below capacity  0/17), lowers 0; mean below capacity +0.0035, largest +0.0295
+JMC   closure_load raises  0/20 (below capacity  0/17), lowers 0; mean below capacity +0.0034, largest +0.0295
+F     stale        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.0146, largest +0.0837
+F     total        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.0146, largest +0.0837
+F     closure      raises  0/20 (below capacity  0/17), lowers 7; mean below capacity -0.0160, largest -0.0096
+skill stale        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.1465, largest +0.8368
+skill total        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.1465, largest +0.8368
+skill closure      raises  0/20 (below capacity  0/17), lowers 6; mean below capacity -0.1597, largest -0.0957
+H1: load -0.238, staleness 0.030, difference [-0.323, -0.217], load significant in 0/17 -> FAILS
+    load harm below capacity, acc: 0.042
+    load harm below capacity, bb: -0.280
+H2: F falls in 20/20
+H3: kappa and F loss: Spearman 0.97, partial given scale and rate 0.72 (p = 0.000664); share of samples lost: 0.97, partial 0.69 (p = 0.00148)
+    kappa 0.006 to 19.82; samples lost 0.141 to 0.769; largest F loss where kappa < 0.1: 0.0095
+H4: closure J positive 0, negative 10 of 20
+
+--- geant2 256-byte packets
+J     load         raises  8/20 (below capacity  5/17), lowers 1; mean below capacity +0.1281, largest +5.5682
+J     stale        raises  5/20 (below capacity  3/17), lowers 0; mean below capacity +0.0991, largest +0.4344
+J     total        raises 11/20 (below capacity  8/17), lowers 0; mean below capacity +0.2272, largest +5.7070
+J     closure      raises  5/20 (below capacity  2/17), lowers 0; mean below capacity +0.0984, largest +1.7786
+J     closure_load raises  3/20 (below capacity  0/17), lowers 1; mean below capacity -0.0007, largest +1.6398
+J_D   load         raises 17/20 (below capacity 14/17), lowers 0; mean below capacity +0.2331, largest +3.7891
+J_D   stale        raises  1/20 (below capacity  0/17), lowers 0; mean below capacity +0.0064, largest +0.0442
+J_D   total        raises 17/20 (below capacity 14/17), lowers 0; mean below capacity +0.2395, largest +3.8064
+J_D   closure      raises  1/20 (below capacity  0/17), lowers 0; mean below capacity +0.0039, largest +0.2449
+J_D   closure_load raises  2/20 (below capacity  0/17), lowers 1; mean below capacity -0.0024, largest +0.2277
+JMC   load         raises 15/20 (below capacity 12/17), lowers 0; mean below capacity +0.0893, largest +0.5579
+JMC   stale        raises  2/20 (below capacity  1/17), lowers 0; mean below capacity +0.0051, largest +0.0191
+JMC   total        raises 14/20 (below capacity 11/17), lowers 0; mean below capacity +0.0944, largest +0.5619
+JMC   closure      raises  0/20 (below capacity  0/17), lowers 0; mean below capacity +0.0086, largest +0.0456
+JMC   closure_load raises  0/20 (below capacity  0/17), lowers 0; mean below capacity +0.0034, largest +0.0456
+F     stale        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.0099, largest +0.0779
+F     total        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.0099, largest +0.0779
+F     closure      raises  0/20 (below capacity  0/17), lowers 9; mean below capacity -0.0098, largest -0.0016
+skill stale        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.0986, largest +0.7786
+skill total        raises 20/20 (below capacity 17/17), lowers 0; mean below capacity +0.0986, largest +0.7786
+skill closure      raises  0/20 (below capacity  0/17), lowers 9; mean below capacity -0.0984, largest -0.0164
+H1: load 0.128, staleness 0.099, difference [-0.018, 0.067], load significant in 5/17 -> FAILS
+    load harm below capacity, acc: 0.042
+    load harm below capacity, bb: 0.086
+H2: F falls in 20/20
+H3: kappa and F loss: Spearman 0.98, partial given scale and rate 0.81 (p = 4.8e-05); share of samples lost: 0.99, partial 0.85 (p = 7.28e-06)
+    kappa 0.006 to 21.48; samples lost 0.055 to 0.847; largest F loss where kappa < 0.1: 0.0064
+H4: closure J positive 5, negative 0 of 20

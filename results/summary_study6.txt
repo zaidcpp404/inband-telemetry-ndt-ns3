@@ -1,0 +1,14 @@
+
+================ Study 6: 6600 runs
+reference                load raises J 12/20, lowers 0; staleness raises J  0, lowers 0; F falls 20/20 (mean 0.0164); below capacity load 0.159, staleness 0.042, difference [0.062, 0.176]; in-band J 2.019
+ 120 s                   load raises J 15/20, lowers 0; staleness raises J  4, lowers 0; F falls 20/20 (mean 0.0160); below capacity load 0.173, staleness 0.036, difference [0.102, 0.177]; in-band J 2.011
+ old link rule           load raises J 14/20, lowers 0; staleness raises J 10, lowers 0; F falls 20/20 (mean 0.0164); below capacity load 0.245, staleness 0.095, difference [0.107, 0.192]; in-band J 2.011
+ samples/8               load raises J  3/20, lowers 0; staleness raises J  0, lowers 0; F falls 20/20 (mean 0.0056); below capacity load 0.040, staleness 0.027, difference [-0.013, 0.037]; in-band J 1.024
+ sync                    load raises J  6/20, lowers 1; staleness raises J  0, lowers 8; F falls 20/20 (mean 0.0198); below capacity load -0.054, staleness -0.241, difference [0.089, 0.288]; in-band J 2.209
+buffer_tel_pkts=2        load raises J 17/20, lowers 0; staleness raises J  0, lowers 0; F falls 20/20 (mean 0.0140); below capacity load 0.417, staleness 0.006, difference [0.398, 0.422]; in-band J 2.105
+buffer_tel_pkts=32       load raises J  9/20, lowers 1; staleness raises J  1, lowers 0; F falls 20/20 (mean 0.0197); below capacity load 0.074, staleness 0.103, difference [-0.114, 0.055]; in-band J 2.797
+central                  load raises J 13/20, lowers 0; staleness raises J  4, lowers 0; F falls 20/20 (mean 0.0221); below capacity load 0.243, staleness 0.038, difference [0.160, 0.249]; in-band J 2.146
+colocated                load raises J  7/20, lowers 0; staleness raises J  0, lowers 0; F falls 20/20 (mean 0.0127); below capacity load 0.081, staleness 0.008, difference [0.028, 0.117]; in-band J 1.767
+eta=0.05                 load raises J 15/20, lowers 0; staleness raises J  0, lowers 0; F falls 20/20 (mean 0.0162); below capacity load 0.275, staleness 0.020, difference [0.226, 0.286]; in-band J 1.856
+eta=0.3                  load raises J  6/20, lowers 1; staleness raises J  0, lowers 0; F falls 20/20 (mean 0.0172); below capacity load 0.116, staleness 0.059, difference [0.013, 0.102]; in-band J 2.508
+eta=0.7                  load raises J  6/20, lowers 1; staleness raises J  0, lowers 0; F falls 20/20 (mean 0.0175); below capacity load 0.109, staleness 0.048, difference [-0.009, 0.118]; in-band J 2.699

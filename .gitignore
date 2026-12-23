@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+# single runs, rebuilt by run_studies.py
+results/cache/

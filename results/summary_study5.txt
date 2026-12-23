@@ -1,0 +1,19 @@
+
+================ Study 5: 8160 runs
+Best rate against the information-free twin (+ = costs more, - = costs less, 0 = not significant; Holm over the 4 scales)
+abilene   s = 0.03  no telemetry  0.896  oracle  1.610 | default 2.847 + | default, out of band 2.916 + | hold 2.850 + | mean 2.396 + | anchored 2.022 +
+abilene   s = 0.1   no telemetry  0.816  oracle  0.636 | default 1.369 + | default, out of band 1.228 + | hold 1.433 + | mean 1.161 + | anchored 0.993 +
+abilene   s = 0.3   no telemetry  0.697  oracle  0.482 | default 1.216 + | default, out of band 1.080 + | hold 1.327 + | mean 1.049 + | anchored 0.904 +
+abilene   s = 1     no telemetry  0.636  oracle  0.405 | default 1.129 + | default, out of band 1.028 + | hold 1.300 + | mean 0.948 + | anchored 0.873 +
+geant2    s = 0.03  no telemetry  3.477  oracle  1.789 | default 4.556 + | default, out of band 3.798 + | hold 4.597 + | mean 4.038 + | anchored 3.477 0
+geant2    s = 0.1   no telemetry  3.319  oracle  1.210 | default 2.625 - | default, out of band 2.191 - | hold 2.798 - | mean 2.205 - | anchored 2.094 -
+geant2    s = 0.3   no telemetry  3.218  oracle  1.045 | default 1.722 - | default, out of band 1.582 - | hold 1.811 - | mean 1.599 - | anchored 1.638 -
+geant2    s = 1     no telemetry  3.204  oracle  0.958 | default 1.662 - | default, out of band 1.579 - | hold 1.757 - | mean 1.510 - | anchored 1.616 -
+nsfnet_A  s = 0.03  no telemetry  3.295  oracle  0.627 | default 1.664 - | default, out of band 1.790 - | hold 1.711 - | mean 1.597 - | anchored 1.429 -
+nsfnet_A  s = 0.1   no telemetry  3.187  oracle  0.376 | default 0.802 - | default, out of band 0.594 - | hold 0.859 - | mean 0.703 - | anchored 0.712 -
+nsfnet_A  s = 0.3   no telemetry  3.037  oracle  0.262 | default 0.454 - | default, out of band 0.393 - | hold 0.488 - | mean 0.425 - | anchored 0.454 -
+nsfnet_A  s = 1     no telemetry  2.979  oracle  0.227 | default 0.404 - | default, out of band 0.375 - | hold 0.445 - | mean 0.390 - | anchored 0.411 -
+nsfnet_B  s = 0.03  no telemetry  4.473  oracle  1.278 | default 2.795 - | default, out of band 2.239 - | hold 2.904 - | mean 2.771 - | anchored 2.257 -
+nsfnet_B  s = 0.1   no telemetry  4.340  oracle  1.061 | default 1.879 - | default, out of band 1.587 - | hold 1.976 - | mean 1.742 - | anchored 1.615 -
+nsfnet_B  s = 0.3   no telemetry  4.215  oracle  0.870 | default 1.312 - | default, out of band 1.178 - | hold 1.411 - | mean 1.247 - | anchored 1.247 -
+nsfnet_B  s = 1     no telemetry  4.236  oracle  0.855 | default 1.241 - | default, out of band 1.192 - | hold 1.322 - | mean 1.190 - | anchored 1.195 -

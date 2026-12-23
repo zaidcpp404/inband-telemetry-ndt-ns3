@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite it as below."
+type: software
+title: "What In-Band Telemetry Costs a Network Digital Twin: Separating Load from Late and Lost Samples (code and data)"
+abstract: >-
+  An ns-3 program, network scenarios, 55,210 run records and analysis scripts for a
+  packet-level study that separates the harm in-band telemetry does through its load from
+  the harm done by late and lost samples, for production traffic and for a network
+  digital twin.
+version: "1.0.0"
+date-released: "2026-12-23"
+license: MIT
+authors:
+  - family-names: "Berjis"
+    given-names: "Zaid H."
+  - family-names: "Ameen"
+    given-names: "Siddeeq Y."
+  - family-names: "AL Jammas"
+    given-names: "Mohammed H."
+keywords:
+  - in-band network telemetry
+  - network digital twin
+  - age of information
+  - network monitoring
+  - adaptive routing
+  - ns-3
+references:
+  - type: software
+    title: "Earlier version of this study (code and data, version 2.4.0)"
+    doi: 10.5281/zenodo.25561909
+    authors:
+      - family-names: "Berjis"
+        given-names: "Zaid H."
+      - family-names: "Ameen"
+        given-names: "Siddeeq Y."
+      - family-names: "AL Jammas"
+        given-names: "Mohammed H."

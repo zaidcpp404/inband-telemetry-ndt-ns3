@@ -1,0 +1,34 @@
+
+================ Study 4: 9720 runs
+abilene   fifo  s = 0.03  uniform none, closest (2;2;2) misses agevio_H by 86.4 points | per tier none, closest (2;1;0.5) misses agevio_H by 85.4 points
+abilene   fifo  s = 0.1   uniform none, closest (2;2;2) misses agevio_H by 36.6 points | per tier none, closest (2;1;0.5) misses agevio_H by 33.2 points
+abilene   fifo  s = 0.3   uniform none, closest (5;5;5) misses add_I by 16.3 points | per tier none, closest (5;2;0.5) misses add_H by 11.1 points
+abilene   fifo  s = 1     uniform none, closest (5;5;5) misses agevio_H by 5.1 points | per tier none, closest (10;5;1) misses add_I by 2.2 points
+abilene   prio  s = 0.03  uniform none, closest (1;1;1) misses agevio_H by 87.4 points | per tier not run
+abilene   prio  s = 0.1   uniform none, closest (5;5;5) misses agevio_H by 48.4 points | per tier not run
+abilene   prio  s = 0.3   uniform none, closest (5;5;5) misses agevio_H by 27.2 points | per tier not run
+abilene   prio  s = 1     uniform none, closest (10;10;10) misses agevio_H by 20.2 points | per tier not run
+geant2    fifo  s = 0.03  uniform none, closest (1;1;1) misses agevio_H by 91.1 points | per tier none, closest (2;1;0.5) misses agevio_H by 93.0 points
+geant2    fifo  s = 0.1   uniform none, closest (5;5;5) misses agevio_H by 29.7 points | per tier none, closest (5;1;0.5) misses add_H by 26.1 points
+geant2    fifo  s = 0.3   uniform none, closest (2;2;2) misses agevio_H by 13.3 points | per tier none, closest (5;1;0.5) misses add_H by 12.0 points
+geant2    fifo  s = 1     uniform none, closest (5;5;5) misses add_I by 1.2 points | per tier none, closest (10;2;1) misses agevio_I by 0.4 points
+geant2    prio  s = 0.03  uniform none, closest (0.5;0.5;0.5) misses agevio_H by 94.3 points | per tier not run
+geant2    prio  s = 0.1   uniform none, closest (2;2;2) misses agevio_H by 49.9 points | per tier not run
+geant2    prio  s = 0.3   uniform none, closest (5;5;5) misses agevio_H by 21.1 points | per tier not run
+geant2    prio  s = 1     uniform none, closest (5;5;5) misses agevio_H by 12.6 points | per tier not run
+nsfnet_A  fifo  s = 0.03  uniform none, closest (1;1;1) misses agevio_H by 90.0 points | per tier none, closest (2;1;0.5) misses agevio_H by 89.6 points
+nsfnet_A  fifo  s = 0.1   uniform none, closest (2;2;2) misses agevio_H by 34.0 points | per tier none, closest (2;1;0.5) misses agevio_H by 30.1 points
+nsfnet_A  fifo  s = 0.3   uniform none, closest (2;2;2) misses agevio_H by 11.5 points | per tier none, closest (2;1;0.5) misses agevio_H by 10.6 points
+nsfnet_A  fifo  s = 1     uniform none, closest (5;5;5) misses add_I by 2.0 points | per tier none, closest (5;2;1) misses add_I by 0.7 points
+nsfnet_A  prio  s = 0.03  uniform none, closest (1;1;1) misses agevio_H by 92.0 points | per tier none, closest (2;1;0.5) misses agevio_H by 93.0 points
+nsfnet_A  prio  s = 0.1   uniform none, closest (2;2;2) misses agevio_H by 49.4 points | per tier none, closest (5;1;0.5) misses agevio_H by 42.6 points
+nsfnet_A  prio  s = 0.3   uniform none, closest (5;5;5) misses agevio_H by 18.9 points | per tier none, closest (5;2;0.5) misses agevio_H by 15.6 points
+nsfnet_A  prio  s = 1     uniform none, closest (5;5;5) misses agevio_H by 9.4 points | per tier none, closest (5;2;1) misses agevio_H by 8.1 points
+nsfnet_B  fifo  s = 0.03  uniform none, closest (1;1;1) misses agevio_H by 89.8 points | per tier none, closest (2;1;0.5) misses agevio_H by 89.9 points
+nsfnet_B  fifo  s = 0.1   uniform none, closest (2;2;2) misses agevio_H by 32.5 points | per tier none, closest (2;1;0.5) misses agevio_H by 28.7 points
+nsfnet_B  fifo  s = 0.3   uniform none, closest (2;2;2) misses agevio_H by 9.5 points | per tier none, closest (2;1;1) misses agevio_H by 9.2 points
+nsfnet_B  fifo  s = 1     uniform none, closest (5;5;5) misses add_I by 1.6 points | per tier (5;2;1) 922 kB/s
+nsfnet_B  prio  s = 0.03  uniform none, closest (1;1;1) misses agevio_H by 92.2 points | per tier not run
+nsfnet_B  prio  s = 0.1   uniform none, closest (2;2;2) misses agevio_H by 46.8 points | per tier not run
+nsfnet_B  prio  s = 0.3   uniform none, closest (5;5;5) misses agevio_H by 14.9 points | per tier not run
+nsfnet_B  prio  s = 1     uniform none, closest (5;5;5) misses agevio_H by 3.6 points | per tier not run

@@ -1,0 +1,112 @@
+
+================ Study 3: 8400 runs
+
+--- abilene: prio, in band, against FIFO
+J         worse in  1, better in  6 of 17 below capacity; mean change -0.1368
+J_D       worse in  0, better in 14 of 17 below capacity; mean change -0.1979
+JMC       worse in  0, better in 14 of 17 below capacity; mean change -0.0483
+F         worse in 15, better in  0 of 17 below capacity; mean change +0.0072
+agevio_H  worse in 16, better in  0 of 17 below capacity; mean change +0.1003
+age       worse in 17, better in  0 of 17 below capacity; mean change +0.3029
+J         mean below capacity: load -0.0198, staleness +0.0092, in-band 1.5097
+F         mean below capacity: staleness +0.0175, in-band 0.9229
+
+--- abilene: tel, in band, against FIFO
+J         worse in 13, better in  0 of 17 below capacity; mean change +0.8746
+J_D       worse in 13, better in  0 of 17 below capacity; mean change +0.1657
+JMC       worse in 11, better in  0 of 17 below capacity; mean change +0.0193
+F         worse in  0, better in 17 of 17 below capacity; mean change -0.0063
+agevio_H  worse in  0, better in 17 of 17 below capacity; mean change -0.1019
+age       worse in  0, better in 17 of 17 below capacity; mean change -0.2025
+J         mean below capacity: load +0.9914, staleness +0.0093, in-band 2.5211
+F         mean below capacity: staleness +0.0040, in-band 0.9363
+
+--- geant2: prio, in band, against FIFO
+J         worse in  0, better in  8 of 17 below capacity; mean change -0.1895
+J_D       worse in  0, better in 14 of 17 below capacity; mean change -0.1868
+JMC       worse in  0, better in 13 of 17 below capacity; mean change -0.0388
+F         worse in 17, better in  0 of 17 below capacity; mean change +0.0085
+agevio_H  worse in 16, better in  0 of 17 below capacity; mean change +0.1022
+age       worse in 17, better in  0 of 17 below capacity; mean change +0.4170
+J         mean below capacity: load +0.0281, staleness +0.1312, in-band 2.3638
+F         mean below capacity: staleness +0.0178, in-band 0.9225
+
+--- geant2: tel, in band, against FIFO
+J         worse in  8, better in  0 of 17 below capacity; mean change +0.5486
+J_D       worse in 10, better in  0 of 17 below capacity; mean change +0.1901
+JMC       worse in  6, better in  0 of 17 below capacity; mean change +0.0112
+F         worse in  0, better in 17 of 17 below capacity; mean change -0.0041
+agevio_H  worse in  0, better in 16 of 17 below capacity; mean change -0.0599
+age       worse in  0, better in 17 of 17 below capacity; mean change -0.1357
+J         mean below capacity: load +0.8558, staleness +0.0416, in-band 3.1018
+F         mean below capacity: staleness +0.0051, in-band 0.9352
+
+--- nsfnet_A: cbs, in band, against FIFO
+J         worse in 15, better in  0 of 17 below capacity; mean change +0.4504
+J_D       worse in 15, better in  0 of 17 below capacity; mean change +0.1562
+JMC       worse in 12, better in  1 of 17 below capacity; mean change +0.0135
+F         worse in  0, better in 17 of 17 below capacity; mean change -0.0027
+agevio_H  worse in  1, better in 16 of 17 below capacity; mean change -0.0422
+age       worse in  0, better in 17 of 17 below capacity; mean change -0.0943
+J         mean below capacity: load +0.6155, staleness +0.0376, in-band 1.3934
+F         mean below capacity: staleness +0.0061, in-band 0.9344
+
+--- nsfnet_A: fifo + latest sample, in band, against FIFO
+J         worse in  0, better in  3 of 17 below capacity; mean change -0.0321
+J_D       worse in  0, better in  4 of 17 below capacity; mean change -0.0389
+JMC       worse in  0, better in  3 of 17 below capacity; mean change -0.0016
+F         worse in  0, better in  3 of 17 below capacity; mean change -0.0002
+agevio_H  worse in  0, better in  3 of 17 below capacity; mean change -0.0062
+age       worse in  0, better in  3 of 17 below capacity; mean change -0.0097
+J         mean below capacity: load +0.1401, staleness +0.0305, in-band 0.9109
+F         mean below capacity: staleness +0.0086, in-band 0.9320
+
+--- nsfnet_A: prio, in band, against FIFO
+J         worse in  0, better in  9 of 17 below capacity; mean change -0.2293
+J_D       worse in  1, better in 14 of 17 below capacity; mean change -0.1987
+JMC       worse in  0, better in 14 of 17 below capacity; mean change -0.0462
+F         worse in 17, better in  0 of 17 below capacity; mean change +0.0070
+agevio_H  worse in 17, better in  0 of 17 below capacity; mean change +0.0883
+age       worse in 17, better in  0 of 17 below capacity; mean change +0.3119
+J         mean below capacity: load -0.0125, staleness -0.0141, in-band 0.7137
+F         mean below capacity: staleness +0.0158, in-band 0.9247
+
+--- nsfnet_A: prio_shared, in band, against FIFO
+J         worse in 10, better in  2 of 17 below capacity; mean change +0.2165
+J_D       worse in  0, better in 14 of 17 below capacity; mean change -0.2252
+JMC       worse in  0, better in 15 of 17 below capacity; mean change -0.0485
+F         worse in 17, better in  0 of 17 below capacity; mean change +0.0056
+agevio_H  worse in 17, better in  0 of 17 below capacity; mean change +0.0816
+age       worse in 17, better in  0 of 17 below capacity; mean change +0.2132
+J         mean below capacity: load +0.2634, staleness +0.1558, in-band 1.1595
+F         mean below capacity: staleness +0.0144, in-band 0.9261
+
+--- nsfnet_A: tel, in band, against FIFO
+J         worse in 13, better in  0 of 17 below capacity; mean change +0.6668
+J_D       worse in 14, better in  0 of 17 below capacity; mean change +0.1486
+JMC       worse in 13, better in  0 of 17 below capacity; mean change +0.0143
+F         worse in  0, better in 17 of 17 below capacity; mean change -0.0045
+agevio_H  worse in  0, better in 17 of 17 below capacity; mean change -0.0737
+age       worse in  0, better in 17 of 17 below capacity; mean change -0.1483
+J         mean below capacity: load +0.8551, staleness +0.0144, in-band 1.6098
+F         mean below capacity: staleness +0.0043, in-band 0.9362
+
+--- nsfnet_B: prio, in band, against FIFO
+J         worse in  0, better in  9 of 17 below capacity; mean change -0.1906
+J_D       worse in  0, better in 14 of 17 below capacity; mean change -0.2123
+JMC       worse in  0, better in 13 of 17 below capacity; mean change -0.0449
+F         worse in 17, better in  0 of 17 below capacity; mean change +0.0054
+agevio_H  worse in 17, better in  0 of 17 below capacity; mean change +0.0763
+age       worse in 17, better in  0 of 17 below capacity; mean change +0.2352
+J         mean below capacity: load +0.0061, staleness +0.0885, in-band 1.6288
+F         mean below capacity: staleness +0.0137, in-band 0.9267
+
+--- nsfnet_B: tel, in band, against FIFO
+J         worse in  8, better in  0 of 17 below capacity; mean change +0.5194
+J_D       worse in 10, better in  0 of 17 below capacity; mean change +0.1571
+JMC       worse in  4, better in  0 of 17 below capacity; mean change +0.0103
+F         worse in  0, better in 17 of 17 below capacity; mean change -0.0039
+agevio_H  worse in  0, better in 17 of 17 below capacity; mean change -0.0648
+age       worse in  0, better in 17 of 17 below capacity; mean change -0.1239
+J         mean below capacity: load +0.7877, staleness +0.0168, in-band 2.3388
+F         mean below capacity: staleness +0.0044, in-band 0.9360
