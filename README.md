@@ -8,8 +8,9 @@ In-band telemetry can do harm in two ways: its bytes delay the production traffi
 the twin late or not at all. This study separates the two in packet-level simulation with ns-3. It runs
 the same network with telemetry that takes no capacity (`FREE`), telemetry that takes capacity but
 arrives on time (`LOAD`), telemetry that arrives late but is never lost (`LATE`), and real in-band
-telemetry (`IN`). The archive holds the program, the scenarios, all 55,210 runs, and the scripts that
-make the tables and data figures of the paper.
+telemetry (`IN`). The archive holds the program, the scenarios, all 55,210 runs of the seven studies,
+1,200 later runs for one exploratory check, and the scripts that make the tables and data figures of the
+paper.
 
 ## Results in short
 
@@ -33,6 +34,10 @@ Load raises the delay and the deadline misses of production traffic on every net
 sizes. These two measures were defined beforehand, but the decision to put them first in the paper was made
 after the result for H1 was known.
 
+Most of the added delay arises on slow links. The added delay cost is 1 to 5 ms at full capacity and about
+a second at the smallest one, whose three cells supply 72% to 77% of the averages in the paper. Load is
+the main cause without them too.
+
 ## Contents
 
 | Path | What it holds |
@@ -43,6 +48,7 @@ after the result for H1 was known.
 | `results/cells_study*.csv`, `summary_study*.txt` | effects with intervals and tests for each cell; summaries |
 | `results/text_numbers.txt` | numbers quoted in the text that are in no table |
 | `results/exploratory_study6_deadlines.txt` | an analysis added after the results were known |
+| `results/exploratory_estimator_window.csv`, `.txt` | 1,200 runs, added in version 1.1.0, that show why lost samples can look better than late ones |
 | `results/START.txt` | SHA-256 fingerprints of the program, scenarios, comparisons and scripts at the start, and of the runs at the end |
 | `docs/COMPARISONS_as_fixed.md` | the comparisons exactly as they stood when the runs started |
 | `docs/COMPARISONS.md` | the same file with two clarifications added after the runs |
@@ -68,6 +74,7 @@ pip install -r requirements.txt
 python tools/analyze.py          # cell tables; prints the summaries
 python tools/make_figures.py     # tables and data figures of the paper
 python tools/text_numbers.py     # numbers quoted in the text
+python tools/estimator_window.py # the exploratory check of the estimator
 ```
 
 ## Repeat the runs
@@ -84,6 +91,7 @@ With `BINARY` standing for the program built in `build/scratch/fbts-ndt-v3/`:
 ```bash
 python tools/test_model.py BINARY          # 26 checks of the program's options
 python tools/repeat_runs.py BINARY 14      # repeats random runs; every column must match
+python tools/estimator_window.py BINARY      # repeats the 1,200 runs of the exploratory check
 python tools/run_studies.py BINARY all --count   # number of runs and expected time
 python tools/run_studies.py BINARY all     # all runs, about 7 hours with 7 jobs on an Apple laptop
 ```
@@ -92,6 +100,13 @@ An interrupted study continues where it stopped. The archived runs were made on 
 processor. Other platforms were not tested and may differ in the last digits.
 
 `tools/make_scenario.py` writes the scenario files from the network data.
+
+## Changes
+
+- **1.1.0**: adds the exploratory check of the twin's estimator (`tools/estimator_window.py` and its 1,200
+  runs) and the numbers quoted in the revised text. The program, the scenarios, the seven studies, the
+  tables and the figures are unchanged.
+- **1.0.0**: first release.
 
 ## Earlier version
 

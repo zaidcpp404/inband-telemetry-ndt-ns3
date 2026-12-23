@@ -145,6 +145,41 @@ err:1.200000   0.10 -0.751 False
 err:1.200000   0.30 -0.749 False
 err:1.200000   1.00 -0.739 False
 
+== Slow links: added delay cost J_D by scale, s, and their share of the average (1.1.0)
+1,500 B nsfnet_A s = 1 0.0052, s = 0.03 0.911 (72% of the average); share of load without s = 0.03: J_D 0.995 JMC 0.986
+1,500 B nsfnet_B s = 1 0.0044, s = 0.03 0.980 (73% of the average); share of load without s = 0.03: J_D 0.998 JMC 0.988
+1,500 B abilene s = 1 0.0042, s = 0.03 0.913 (73% of the average); share of load without s = 0.03: J_D 0.999 JMC 0.997
+1,500 B geant2 s = 1 0.0035, s = 0.03 0.865 (73% of the average); share of load without s = 0.03: J_D 0.982 JMC 0.956
+256 B nsfnet_A s = 1 0.0034, s = 0.03 1.037 (75% of the average); share of load without s = 0.03: J_D 0.998 JMC 0.982
+256 B nsfnet_B s = 1 0.0022, s = 0.03 1.178 (77% of the average); share of load without s = 0.03: J_D 0.991 JMC 0.983
+256 B abilene s = 1 0.0011, s = 0.03 1.122 (77% of the average); share of load without s = 0.03: J_D 0.999 JMC 0.997
+256 B geant2 s = 1 0.0020, s = 0.03 1.014 (77% of the average); share of load without s = 0.03: J_D 0.964 JMC 0.935
+
+== Fewer seeds: H1 with the first ten seeds, 1,500 B, cells of 17 in which load raises J (exploratory, 1.1.0)
+nsfnet_A 9 difference to staleness [0.062, 0.176]
+nsfnet_B 10 difference to staleness [0.206, 0.247]
+abilene 6 difference to staleness [0.070, 0.184]
+geant2 4 difference to staleness [0.040, 0.150]
+
+== Lost samples better than late ones: cells with a significantly higher F in IN than in LATE (1.1.0)
+scenario  scale  tau      mean  below
+nsfnet_A   0.03 10.0 -0.004985  False
+nsfnet_B   0.03  5.0 -0.000847  False
+nsfnet_B   0.03 10.0 -0.005450  False
+ abilene   0.03  5.0 -0.000496  False
+ abilene   0.03 10.0 -0.005727  False
+  geant2   0.03 10.0 -0.003212  False
+
+== Abilene: J with the true delays against no telemetry; links on the two paths (1.1.0)
+scale      0.03   0.10   0.30   1.00
+policy                              
+infofree  0.896  0.816  0.697  0.636
+oracle    1.610  0.636  0.482  0.405
+second path longer for 94 of 100 devices
+
+== Slowest access link (1.1.0)
+141 kbit/s; one healthcare sample takes 0.23 s
+
 == Sensitivity
 Exploratory (added after the results of study 6 were seen): delay and deadline measures under the single changes, NSFNET A, 10 seeds
 reference          J_D: load up 17 down 0, stale up 0 down 0, means +0.2267 / +0.0017, diff [0.2168, 0.2334] | JMC: load up 17 down 0, stale up 0 down 0, means +0.0719 / +0.0011, diff [0.0698, 0.0720]

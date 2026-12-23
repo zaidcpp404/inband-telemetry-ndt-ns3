@@ -1,0 +1,19 @@
+1200 runs; with 60 pairs 360 of 360 equal study 1 in F and J
+ 60 pairs nsfnet_A  10/s F in LATE minus F in IN -0.0050 [-0.0052, -0.0047], LATE better in 0 of 30 seeds, p = 1.9e-09
+ 60 pairs nsfnet_B  10/s F in LATE minus F in IN -0.0054 [-0.0056, -0.0053], LATE better in 0 of 30 seeds, p = 1.9e-09
+ 60 pairs abilene   10/s F in LATE minus F in IN -0.0057 [-0.0058, -0.0056], LATE better in 0 of 30 seeds, p = 1.9e-09
+ 60 pairs geant2    10/s F in LATE minus F in IN -0.0032 [-0.0036, -0.0028], LATE better in 1 of 30 seeds, p = 3.7e-09
+ 60 pairs nsfnet_B   5/s F in LATE minus F in IN -0.0008 [-0.0011, -0.0006], LATE better in 3 of 30 seeds, p = 5.1e-06
+ 60 pairs abilene    5/s F in LATE minus F in IN -0.0005 [-0.0007, -0.0003], LATE better in 5 of 30 seeds, p = 5.6e-05
+300 pairs nsfnet_A  10/s F in LATE minus F in IN +0.0025 [+0.0023, +0.0027], LATE better in 30 of 30 seeds, p = 1.9e-09
+300 pairs nsfnet_B  10/s F in LATE minus F in IN +0.0020 [+0.0019, +0.0021], LATE better in 30 of 30 seeds, p = 1.9e-09
+300 pairs abilene   10/s F in LATE minus F in IN +0.0009 [+0.0008, +0.0009], LATE better in 30 of 30 seeds, p = 1.9e-09
+300 pairs geant2    10/s F in LATE minus F in IN +0.0045 [+0.0042, +0.0049], LATE better in 30 of 30 seeds, p = 1.9e-09
+300 pairs nsfnet_B   5/s F in LATE minus F in IN +0.0025 [+0.0023, +0.0027], LATE better in 30 of 30 seeds, p = 1.9e-09
+300 pairs abilene    5/s F in LATE minus F in IN +0.0021 [+0.0019, +0.0024], LATE better in 30 of 30 seeds, p = 1.9e-09
+600 pairs nsfnet_A  10/s F in LATE minus F in IN +0.0030 [+0.0027, +0.0032], LATE better in 30 of 30 seeds, p = 1.9e-09
+600 pairs nsfnet_B  10/s F in LATE minus F in IN +0.0025 [+0.0024, +0.0026], LATE better in 30 of 30 seeds, p = 1.9e-09
+600 pairs abilene   10/s F in LATE minus F in IN +0.0014 [+0.0013, +0.0014], LATE better in 30 of 30 seeds, p = 1.9e-09
+600 pairs geant2    10/s F in LATE minus F in IN +0.0050 [+0.0047, +0.0054], LATE better in 30 of 30 seeds, p = 1.9e-09
+600 pairs nsfnet_B   5/s F in LATE minus F in IN +0.0025 [+0.0023, +0.0027], LATE better in 30 of 30 seeds, p = 1.9e-09
+600 pairs abilene    5/s F in LATE minus F in IN +0.0021 [+0.0019, +0.0024], LATE better in 30 of 30 seeds, p = 1.9e-09

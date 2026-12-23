@@ -77,6 +77,27 @@ def main():
     print(C[4].groupby(["scenario", "queue", "scale", "kind"]).miss.min().le(0).groupby("kind").agg(["sum", "size"]).to_string())
     head("Sampling on error: bytes against the nearest periodic rate")
     t = C[7]; print(t.assign(more=(t.kBps / t.periodic_kBps - 1).round(3), wins=(t.F > t.F_periodic) & (t.pF_holm < .05) & ~((t.pJ_holm < .05) & (t.J > t.J_periodic)))[["trigger", "scale", "more", "wins"]].to_string(index=False))
+    head("Slow links: added delay cost J_D by scale, s, and their share of the average (1.1.0)")
+    for k in SIZE:
+        for n in A.NETS:
+            q = C[k][(C[k].scenario == n) & (C[k].y == "J_D") & (C[k].effect == "load") & C[k].below]; m = q.groupby("scale")["mean"].mean()
+            t = []
+            for y in ("J_D", "JMC"):
+                d = S[k][(S[k].scenario == n) & (S[k].scale >= .1)]; l, s = A.mean_below(d, y, "LOAD", "FREE").mean(), A.mean_below(d, y, "IN", "LOAD").mean(); t.append(f"{y} {l / (l + s):.3f}")
+            print(SIZE[k], n, f"s = 1 {m[1.0]:.4f}, s = 0.03 {m[.03]:.3f} ({q[q.scale == .03]['mean'].sum() / q['mean'].sum():.0%} of the average); share of load without s = 0.03:", *t)
+    head("Fewer seeds: H1 with the first ten seeds, 1,500 B, cells of 17 in which load raises J (exploratory, 1.1.0)")
+    for n in A.NETS:
+        d = S[1][(S[1].scenario == n) & (S[1].seed <= 10010)]; e = A.effects(d, "J", ["load"]); lo, hi = A.boot(A.mean_below(d, "J", "LOAD", "FREE") - A.mean_below(d, "J", "IN", "LOAD"))
+        print(n, ((e.sig > 0) & e.below).sum(), f"difference to staleness [{lo:.3f}, {hi:.3f}]")
+    head("Lost samples better than late ones: cells with a significantly higher F in IN than in LATE (1.1.0)")
+    q = C[1][(C[1].y == "F") & (C[1].effect == "loss") & (C[1].sig < 0)]; print(q[["scenario", "scale", "tau", "mean", "below"]].to_string(index=False))
+    head("Abilene: J with the true delays against no telemetry; links on the two paths (1.1.0)")
+    a5 = S[5][S[5].scenario == "abilene"]; print(a5[a5.policy.isin(["oracle", "infofree"])].groupby(["policy", "scale"]).J.mean().unstack().round(3).to_string())
+    h = {}
+    for l in open(f"{A.HERE}/scenarios/abilene.scn"):
+        if l.startswith("PATH"): t = l.split(); h[t[1], t[2]] = len(t) - 4
+    d = [h[i, "1"] - h[i, "0"] for i, k in h if k == "0"]; print("second path longer for", sum(x > 0 for x in d), "of", len(d), "devices")
+    head("Slowest access link (1.1.0)"); print(f"{500e3 * .03 / .85 * 8 / 1e3:.0f} kbit/s; one healthcare sample takes {4096 / (500e3 * .03 / .85):.2f} s")
     head("Sensitivity"); x = deadlines(); print(x)
     f = f"{A.HERE}/results/exploratory_study6_deadlines.txt"
     if "--write-deadlines" in sys.argv: open(f, "w").write(x)
